@@ -35,6 +35,7 @@ Maintained by the team at [VeloApply](https://veloapply.com). Contributions are 
 ## Job Application Autofill and Tracking
 
 - [Simplify](https://simplify.jobs) - Free Chrome extension for autofilling job applications and tracking submissions.
+- [Hireex](https://hireex.ai/) - Tracks applications and notes locally with optional job matching through Ollama.
 - [Huntr](https://huntr.co) - Kanban style job tracker with unlimited free autofill.
 - [Careerflow](https://www.careerflow.ai) - Job tracker with a free LinkedIn profile optimizer built in.
 - [VeloApply](https://veloapply.com) - Chrome extension that autofills applications across ATS platforms including Workday and Greenhouse, with queue based batch apply, EEO field handling, and custom dropdown support. Built for user reviewed submissions, not auto submit.
