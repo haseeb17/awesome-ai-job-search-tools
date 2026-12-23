@@ -66,6 +66,7 @@ Maintained by the team at [VeloApply](https://veloapply.com). Contributions are 
 - [Levels.fyi](https://www.levels.fyi) - Crowdsourced compensation data, strongest for tech roles.
 - [Glassdoor](https://www.glassdoor.com) - Company reviews paired with self reported salary data.
 - [Payscale](https://www.payscale.com) - Salary benchmarking by role, location, and experience.
+- [Second Summit Offer Comparison](https://secondsummit.ai/tools/offer-comparison/) - Compares first-year and recurring compensation across US job offers, adjusted for local prices.
 
 ## Open Source Projects
 
